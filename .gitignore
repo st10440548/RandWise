@@ -1,0 +1,23 @@
+# Built outputs
+/build
+/app/build
+
+# Gradle
+.gradle
+gradle/wrapper/gradle-wrapper.jar
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+
+# Key stores — never commit signing keys
+*.jks
+*.keystore
+
+# Generated code
+app/src/main/java/com/randwise/app/ui/expenses/AddExpenseFragmentArgs.kt
+app/src/main/java/com/randwise/app/ui/expenses/ExpensesFragmentDirections.kt

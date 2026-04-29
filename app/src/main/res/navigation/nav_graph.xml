@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.randwise.app.ui.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home"/>
+
+    <fragment
+        android:id="@+id/expensesFragment"
+        android:name="com.randwise.app.ui.expenses.ExpensesFragment"
+        android:label="Expenses"
+        tools:layout="@layout/fragment_expenses">
+
+        <action
+            android:id="@+id/actionExpensesToAddExpense"
+            app:destination="@id/addExpenseFragment"/>
+
+        <action
+            android:id="@+id/actionExpensesToPhotoView"
+            app:destination="@id/photoViewFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/addExpenseFragment"
+        android:name="com.randwise.app.ui.expenses.AddExpenseFragment"
+        android:label="Add Expense"
+        tools:layout="@layout/fragment_add_expense">
+
+        <argument
+            android:name="expenseId"
+            app:argType="long"
+            android:defaultValue="-1"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/photoViewFragment"
+        android:name="com.randwise.app.ui.expenses.PhotoViewFragment"
+        android:label="Receipt Photo"
+        tools:layout="@layout/fragment_photo_view">
+
+        <argument
+            android:name="photoPath"
+            app:argType="string"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/categoriesFragment"
+        android:name="com.randwise.app.ui.categories.CategoriesFragment"
+        android:label="Categories"
+        tools:layout="@layout/fragment_categories"/>
+
+    <fragment
+        android:id="@+id/budgetFragment"
+        android:name="com.randwise.app.ui.budget.BudgetFragment"
+        android:label="Budget Goals"
+        tools:layout="@layout/fragment_budget"/>
+
+    <fragment
+        android:id="@+id/reportsFragment"
+        android:name="com.randwise.app.ui.reports.ReportsFragment"
+        android:label="Reports"
+        tools:layout="@layout/fragment_reports"/>
+
+</navigation>

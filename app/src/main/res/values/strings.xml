@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RandWise</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_expenses">Expenses</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_budget">Budget</string>
+    <string name="nav_reports">Reports</string>
+</resources>
